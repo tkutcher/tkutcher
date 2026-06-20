@@ -21,6 +21,15 @@ else
   echo "install.zsh: $TKRC already exists, skipping scaffold"
 fi
 
+P10K_DIR="${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k"
+if [[ -d "$P10K_DIR" ]]; then
+  echo "install.zsh: powerlevel10k already installed, skipping"
+else
+  mkdir -p "${P10K_DIR:h}"
+  git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$P10K_DIR"
+  echo "install.zsh: installed powerlevel10k to $P10K_DIR"
+fi
+
 # Build the block to inject into ~/.zshrc
 block="$MARKER_BEGIN\n"
 

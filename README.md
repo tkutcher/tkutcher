@@ -125,6 +125,8 @@ zsh ~/TK/github/tkutcher/install.zsh
 
 **[`tkrc.json`](tkrc.json)** is the template config — `install.zsh` scaffolds it to `~/.tkrc.json` on first run. Edit `~/.tkrc.json` per machine; it is not tracked by this repo.
 
+`install.zsh` also installs the Powerlevel10k oh-my-zsh theme into `${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k` when it isn't already present.
+
 | Property | Type | Description |
 |---|---|---|
 | `env` | object | Key/value pairs exported into the shell (`TK_LIB_DIR`, `TK_INBOX_DIR`, etc.) |
