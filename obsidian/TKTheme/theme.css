@@ -1,0 +1,46 @@
+/* TKTheme — Obsidian theme for tk-vault
+ *
+ * Lives in the tkutcher repo and is symlinked into the vault:
+ *   ln -sfn ~/TK/git-repos/tkutcher/obsidian/TKTheme \
+ *           ~/TK/tk-vault/.obsidian/themes/TKTheme
+ * then select "TKTheme" under Settings → Appearance → Theme.
+ */
+
+:root,
+.theme-dark,
+.theme-light {
+	--font-interface-theme:
+		"Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--font-text-theme:
+		"Space Grotesk", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial,
+		sans-serif;
+	--font-monospace-theme:
+		"JetBrains Mono", "Fira Code", "Consolas", "Menlo", monospace;
+}
+
+/* Colors ported from ~/TK/git-repos/tkutcher.com/src/brand.css (the site's
+ * design tokens). Fonts above already matched the brand; this brings the
+ * palette in line too. accent-h/s/l is --brand-color-accent (#9889ff)
+ * converted to HSL, since that's the color the site actually uses for links,
+ * highlights, and active states (--brand-color-primary is a legacy/archived
+ * tone on the live site, not the working accent). Light-mode accent keeps the
+ * same hue/saturation at a lower lightness for contrast on a light ground,
+ * matching how the dark→light accent shift worked before.
+ */
+:root,
+.theme-dark {
+	--background-primary: #0c101b;   /* --brand-color-paper */
+	--background-secondary: #151a2a; /* --brand-color-paper-bright */
+	--code-background: #121726;      /* --brand-color-surface */
+	--accent-h: 248;
+	--accent-s: 100%;
+	--accent-l: 77%;
+}
+
+.theme-light {
+	--background-primary: #f3f6ff;   /* --brand-color-ink, used as light ground */
+	--background-secondary: #e3e9f7;
+	--accent-h: 248;
+	--accent-s: 100%;
+	--accent-l: 58%;
+}
