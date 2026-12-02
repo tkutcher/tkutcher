@@ -1,7 +1,7 @@
 {
   "env": {
     "TK_LIB_DIR": "$HOME/TK/github/tkutcher",
-    "TK_INBOX_DIR": "$HOME/TK/tk-vault/_sys/inbox"
+    "TK_INBOX_DIR": "$HOME/TK/tk-vault/_inbox"
   },
   "go2_targets": {
     "tk": "$HOME/TK",
